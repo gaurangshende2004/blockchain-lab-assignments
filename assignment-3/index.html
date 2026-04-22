@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SimpleStorage DApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>SimpleStorage DApp</h1>
+
+  <button onclick="connectWallet()">Connect MetaMask</button>
+  <p id="account"></p>
+
+  <hr>
+
+  <input type="number" id="valueInput" placeholder="Enter value">
+  <button onclick="setValue()">Set Value</button>
+
+  <button onclick="getValue()">Get Value</button>
+  <p id="result"></p>
+
+  <script type="module" src="main.js"></script>
+<script src="contract.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
